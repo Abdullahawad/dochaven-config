@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "configVersion": 16,
-  "publishedAt": "2026-11-28T17:06:00.000Z",
+  "configVersion": 17,
+  "publishedAt": "2026-11-28T19:50:00.000Z",
   "home": {
     "appTitle": "DocHaven",
     "heroTitle": "أهلاً بك !",
@@ -70,7 +70,7 @@
     "loadingText": "جاري فتح التطبيق...",
     "subtitleText": "تجهيز المحررات العربية ومساحة الحفظ المحلي الآمن",
     "footerCredit": "مجموعة البيان للتقنية والحلول الرقمية ·",
-    "versionLabel": "DocHaven Suite v1.3.8"
+    "versionLabel": "DocHaven Suite v1.3.9"
   },
   "tools": {
     "heroTitle": "أدوات المكتب الفائقة",
@@ -108,10 +108,10 @@
     "footerBadgeText": "صُمّم وطُوّر بعناية للمستخدم العربي"
   },
   "appUpdate": {
-    "latestVersionCode": 21,
-    "latestVersionName": "1.3.8",
+    "latestVersionCode": 22,
+    "latestVersionName": "1.3.9",
     "minSupportedVersionCode": 1,
-    "releaseNotesAr": "حفظ جداول وتنسيقات Word الأصلية عند التحرير والتصدير، تشغيل جميع أدوات «من ملفاتي» على الملفات الحقيقية، إعادة تنسيق شاشة الإعدادات والميزات، وتبسيط نافذة معلومات التطبيق.",
+    "releaseNotesAr": "ترقية شاملة لأداة تحويل PDF إلى Word بمحرك الهندسة والألوان: نقل جميع الجداول والأعمدة والصفوف المدمجة، الألوان وتظليل الخلايا الأصلية، والأسطر المتعددة بدقة مطابقة للأصل.",
     "updateUrl": "https://github.com/Abdullahawad/dochaven-config/releases/latest/download/DocHaven.apk",
     "forceUpdate": false
   }
