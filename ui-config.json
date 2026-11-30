@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "configVersion": 18,
-  "publishedAt": "2026-11-28T22:40:00.000Z",
+  "configVersion": 19,
+  "publishedAt": "2026-11-30T15:20:00.000Z",
   "home": {
     "appTitle": "DocHaven",
     "heroTitle": "أهلاً بك !",
@@ -70,7 +70,7 @@
     "loadingText": "جاري فتح التطبيق...",
     "subtitleText": "تجهيز المحررات العربية ومساحة الحفظ المحلي الآمن",
     "footerCredit": "مجموعة البيان للتقنية والحلول الرقمية ·",
-    "versionLabel": "DocHaven Suite v1.4.0"
+    "versionLabel": "DocHaven Suite v1.4.1"
   },
   "tools": {
     "heroTitle": "أدوات المكتب الفائقة",
@@ -108,10 +108,10 @@
     "footerBadgeText": "صُمّم وطُوّر بعناية للمستخدم العربي"
   },
   "appUpdate": {
-    "latestVersionCode": 23,
-    "latestVersionName": "1.4.0",
+    "latestVersionCode": 24,
+    "latestVersionName": "1.4.1",
     "minSupportedVersionCode": 1,
-    "releaseNotesAr": "فتح ملفات PDF للتحرير في Word بكامل الجداول والألوان ودمج الأعمدة، الحفاظ على تنسيق وألوان خلايا Excel عند التحرير، تناسق تام عند التكبير والتصغير، وتوسيع مساحة الشبكة.",
+    "releaseNotesAr": "توحيد واجهات العرض والتحرير بنفس التنسيق الأصلي لـ Word وExcel وSlides، وإضافة إحصاءات العمود والتصفية المتقدمة بالبحث والخلاصة الذكية لجدول Excel مع إنشاء ورقة خلاصة بضغطة واحدة.",
     "updateUrl": "https://github.com/Abdullahawad/dochaven-config/releases/latest/download/DocHaven.apk",
     "forceUpdate": false
   }
