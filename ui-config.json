@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "configVersion": 20,
-  "publishedAt": "2026-11-30T18:15:00.000Z",
+  "configVersion": 21,
+  "publishedAt": "2026-11-30T20:05:00.000Z",
   "home": {
     "appTitle": "DocHaven",
     "heroTitle": "أهلاً بك !",
@@ -70,7 +70,7 @@
     "loadingText": "جاري فتح التطبيق...",
     "subtitleText": "تجهيز المحررات العربية ومساحة الحفظ المحلي الآمن",
     "footerCredit": "مجموعة البيان للتقنية والحلول الرقمية ·",
-    "versionLabel": "DocHaven Suite v1.4.2"
+    "versionLabel": "DocHaven Suite v1.4.3"
   },
   "tools": {
     "heroTitle": "أدوات المكتب الفائقة",
@@ -108,10 +108,10 @@
     "footerBadgeText": "صُمّم وطُوّر بعناية للمستخدم العربي"
   },
   "appUpdate": {
-    "latestVersionCode": 25,
-    "latestVersionName": "1.4.2",
+    "latestVersionCode": 26,
+    "latestVersionName": "1.4.3",
     "minSupportedVersionCode": 1,
-    "releaseNotesAr": "إزالة العنصر السفلي وزر فتح بتطبيق آخر في Excel، إضافة شريط سريع للنسخ واللصق (يدعم النطاقات المتعددة) والحذف والتعديل الفوري، وتحصين التصفية عند وجود خلايا فارغة وسط العمود.",
+    "releaseNotesAr": "توحيد فتح وتحرير ملفات Excel بالكامل داخل واجهة المحرر الأنيقة مع دعم التعديل الفوري أو القراءة المجانية دون انتقال، وتحسين وتنسيق نافذة البحث داخل الجداول لتكون أوضح وأكثر تناسقاً.",
     "updateUrl": "https://github.com/Abdullahawad/dochaven-config/releases/latest/download/DocHaven.apk",
     "forceUpdate": false
   }
